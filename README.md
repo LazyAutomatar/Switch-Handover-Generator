@@ -5,7 +5,7 @@
 Parse Cisco Catalyst switch configurations, wireless AP operational logs, and read-only live SSH discovery sessions into client-ready handover deliverables. Reconcile multi-tier campus topologies, inspect unified port/VLAN/optic tables, and export presentation-grade Excel workbooks, CSVs, and interactive Draw.io (`.drawio`) diagrams.
 
 [![Version](https://img.shields.io/badge/version-2.1.0-0078D4.svg)](CHANGELOG.md)
-[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-555555.svg)](#download)
+[![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-555555.svg)](#download)
 [![Runtime](https://img.shields.io/badge/.NET-10.0-512BD4.svg)](https://dotnet.microsoft.com/)
 [![License](https://img.shields.io/badge/license-Freeware%20EULA-brightgreen.svg)](EULA.txt)
 [![Developer](https://img.shields.io/badge/developer-Yash%20Nalawde-blue.svg)](#support-and-license)
@@ -53,17 +53,13 @@ Parse Cisco Catalyst switch configurations, wireless AP operational logs, and re
 
 ## Download
 
-Choose the package for your operating system. All packages are self-contained and bundle the .NET 10 runtime—no separate runtime installation is required.
+v2.1.0 is published for Windows x64. All packages are self-contained and bundle the .NET 10 runtime—no separate runtime installation is required.
 
 | Platform | Architecture | Package | How to Start |
 | :--- | :--- | :--- | :--- |
 | **Windows** | x64 (Installer) | `SwitchHandoverGenerator_Setup_v2.1.0.exe` | Run the per-user setup wizard (no admin rights required); launches from Start menu or Desktop shortcut. |
 | **Windows** | x64 (Portable ZIP) | `SwitchHandoverGenerator-win-x64.zip` | Extract the archive and run `SwitchHandover.Desktop.exe`. |
 | **Windows** | x64 (Standalone) | `SwitchHandover.Desktop.exe` | Launch directly from Explorer or command line. |
-| **macOS** | Apple Silicon | `SwitchHandoverGenerator-osx-arm64.zip` | Extract archive and drag `SwitchHandoverGenerator.app` to `/Applications`. |
-| **macOS** | Intel x64 | `SwitchHandoverGenerator-osx-x64.zip` | Extract archive and drag `SwitchHandoverGenerator.app` to `/Applications`. |
-| **Linux** | x64 | `SwitchHandoverGenerator-linux-x64.tar.gz` | Extract, run `chmod +x SwitchHandover.Desktop`, and execute `./SwitchHandover.Desktop`. |
-| **Linux** | ARM64 | `SwitchHandoverGenerator-linux-arm64.tar.gz` | Extract, run `chmod +x SwitchHandover.Desktop`, and execute `./SwitchHandover.Desktop`. |
 
 [View all available release packages and checksums](https://github.com/LazyAutomatar/Switch-Handover-Generator/releases)
 
@@ -71,7 +67,7 @@ Choose the package for your operating system. All packages are self-contained an
 
 | Item | Requirement |
 | :--- | :--- |
-| Operating system | Windows 10 or 11 (x64), macOS 12 or later (Apple Silicon or Intel), or a current 64-bit Linux desktop (x64 or ARM64) |
+| Operating system | Windows 10 or 11 (x64) |
 | Runtime | None. Every package is self-contained. |
 | Disk and memory | About 250 MB free disk space and 4 GB RAM. Large multi-site captures benefit from 8 GB. |
 | Network (live mode only) | SSH (TCP 22) or Telnet (TCP 23) reach to the switches, and a read-only account that can run `show` commands in privileged EXEC |
@@ -245,7 +241,7 @@ Topology generation reconciles captured device identities, classifies network ti
 
 A few seconds after startup the app checks the latest release of [LazyAutomatar/Switch-Handover-Generator](https://github.com/LazyAutomatar/Switch-Handover-Generator/releases). When a newer version exists, an **Update vX.Y.Z** button appears in the title bar. Click it, or open **About & System → Check for Updates**, to read the release notes and review the update.
 
-On Windows, **Download & Install** fetches the installer from the official release only, checks its SHA-256 checksum, closes the app, installs silently and relaunches. On macOS and Linux, **Browse Releases** opens the downloads page. **About & System → Release Changelog & History** lists the installed release notes offline. Offline or air-gapped machines skip the check silently.
+On Windows, **Download & Install** fetches the installer from the official release only, checks its SHA-256 checksum, closes the app, installs silently and relaunches. **About & System → Release Changelog & History** lists the installed release notes offline. Offline or air-gapped machines skip the check silently.
 
 ---
 
