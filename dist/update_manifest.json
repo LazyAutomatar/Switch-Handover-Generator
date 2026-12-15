@@ -1,0 +1,38 @@
+{
+    "product":  "Switch Handover Generator",
+    "version":  "2.1.0",
+    "tag":  "v2.1.0",
+    "title":  "Switch Handover Generator v2.1.0",
+    "releaseUrl":  "https://github.com/LazyAutomatar/Switch-Handover-Generator/releases/tag/v2.1.0",
+    "downloadUrl":  "https://github.com/LazyAutomatar/Switch-Handover-Generator/releases/download/v2.1.0/SwitchHandoverGenerator_Setup_v2.1.0.exe",
+    "assetName":  "SwitchHandoverGenerator_Setup_v2.1.0.exe",
+    "sha256":  "a8c695189232785609c8fe70116185da44605992b8e7d8141c4498de8336bb40",
+    "fileSizeBytes":  50430275,
+    "publishedAt":  "2026-12-10T19:38:49.6645118Z",
+    "releaseNotes":  "### Added\r\n- **Navigation sidebar:** Handover Workspace, Live SSH \u0026 Vault, Command Reference, Settings, and About \u0026 System now have their own pages in a collapsible sidebar that switches to a compact rail on narrow windows.\r\n- **Settings page:** Choose System Default, Dark (default) or Light theme and a display scale from 75% to 125%, or let the app pick one from your Windows display scaling. \u003ckbd\u003eCtrl\u003c/kbd\u003e+\u003ckbd\u003e+\u003c/kbd\u003e, \u003ckbd\u003eCtrl\u003c/kbd\u003e+\u003ckbd\u003e-\u003c/kbd\u003e and \u003ckbd\u003eCtrl\u003c/kbd\u003e+\u003ckbd\u003e0\u003c/kbd\u003e zoom from anywhere.\r\n- **About \u0026 System:** Version and runtime details, an in-app updater with release notes and download progress, developer links (LinkedIn, GitHub, Buy Me a Coffee), the release history, and a capabilities summary.\r\n- **Automatic update check:** A few seconds after startup the app checks the latest GitHub release and shows an **Update vX.Y.Z** button in the title bar when a newer version is available. Updates are SHA-256 verified and install silently, then relaunch the app.\r\n\r\n### Changed\r\n- **Neighbour discovery:** Live discovery reads both CDP and LLDP details and classifies neighbours by their advertised capabilities first, using the same rules as Bulk Switch Backup Pro. IP phones, hosts, servers and unusable management addresses are never crawled.\r\n- **Topology diagrams:** Draw.io layout, connector routing and the topology parser now match Network Health Reporter. Port-channel members collapse into one connector, and devices with similar names stay separate.\r\n- **Secret redaction:** Logs and findings now also hide generic keys, pre-shared keys, SNMPv3 auth/priv passwords and key=value secrets, and SNMP communities are hidden completely.\r\n- The window opens no larger than the screen\u0027s working area, and the title bar matches the other LazyAutomatar network tools.\r\n\r\n### Security\r\n- Live sessions block configuration, write, reload, copy and clear commands before they reach a device, and fall back to `terminal datadump` on Small Business switches that reject `terminal length 0`.",
+    "developer":  "Yash Nalawde",
+    "repository":  "https://github.com/LazyAutomatar/Switch-Handover-Generator",
+    "packages":  [
+                     {
+                         "platform":  "win-x64",
+                         "packageType":  "installer",
+                         "filename":  "SwitchHandoverGenerator_Setup_v2.1.0.exe",
+                         "sha256":  "a8c695189232785609c8fe70116185da44605992b8e7d8141c4498de8336bb40",
+                         "bytes":  50430275
+                     },
+                     {
+                         "platform":  "win-x64",
+                         "packageType":  "zip",
+                         "filename":  "SwitchHandoverGenerator-win-x64.zip",
+                         "sha256":  "8dbd0f9c1c88d35391b1a5feec980569e89210eee7082d0fe7106c33272eec34",
+                         "bytes":  50121024
+                     },
+                     {
+                         "platform":  "win-x64",
+                         "packageType":  "standalone",
+                         "filename":  "SwitchHandover.Desktop.exe",
+                         "sha256":  "33d1bf994e101432b7b8b3dca06137d5d3404c157bad2de0dc987d200f24c18d",
+                         "bytes":  56055050
+                     }
+                 ]
+}
