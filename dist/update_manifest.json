@@ -1,38 +1,52 @@
 {
-    "product":  "Switch Handover Generator",
-    "version":  "2.1.0",
-    "tag":  "v2.1.0",
-    "title":  "Switch Handover Generator v2.1.0",
-    "releaseUrl":  "https://github.com/LazyAutomatar/Switch-Handover-Generator/releases/tag/v2.1.0",
-    "downloadUrl":  "https://github.com/LazyAutomatar/Switch-Handover-Generator/releases/download/v2.1.0/SwitchHandoverGenerator_Setup_v2.1.0.exe",
-    "assetName":  "SwitchHandoverGenerator_Setup_v2.1.0.exe",
-    "sha256":  "a8c695189232785609c8fe70116185da44605992b8e7d8141c4498de8336bb40",
-    "fileSizeBytes":  50430275,
-    "publishedAt":  "2026-12-10T19:38:49.6645118Z",
-    "releaseNotes":  "### Added\r\n- **Navigation sidebar:** Handover Workspace, Live SSH \u0026 Vault, Command Reference, Settings, and About \u0026 System now have their own pages in a collapsible sidebar that switches to a compact rail on narrow windows.\r\n- **Settings page:** Choose System Default, Dark (default) or Light theme and a display scale from 75% to 125%, or let the app pick one from your Windows display scaling. \u003ckbd\u003eCtrl\u003c/kbd\u003e+\u003ckbd\u003e+\u003c/kbd\u003e, \u003ckbd\u003eCtrl\u003c/kbd\u003e+\u003ckbd\u003e-\u003c/kbd\u003e and \u003ckbd\u003eCtrl\u003c/kbd\u003e+\u003ckbd\u003e0\u003c/kbd\u003e zoom from anywhere.\r\n- **About \u0026 System:** Version and runtime details, an in-app updater with release notes and download progress, developer links (LinkedIn, GitHub, Buy Me a Coffee), the release history, and a capabilities summary.\r\n- **Automatic update check:** A few seconds after startup the app checks the latest GitHub release and shows an **Update vX.Y.Z** button in the title bar when a newer version is available. Updates are SHA-256 verified and install silently, then relaunch the app.\r\n\r\n### Changed\r\n- **Neighbour discovery:** Live discovery reads both CDP and LLDP details and classifies neighbours by their advertised capabilities first, using the same rules as Bulk Switch Backup Pro. IP phones, hosts, servers and unusable management addresses are never crawled.\r\n- **Topology diagrams:** Draw.io layout, connector routing and the topology parser now match Network Health Reporter. Port-channel members collapse into one connector, and devices with similar names stay separate.\r\n- **Secret redaction:** Logs and findings now also hide generic keys, pre-shared keys, SNMPv3 auth/priv passwords and key=value secrets, and SNMP communities are hidden completely.\r\n- The window opens no larger than the screen\u0027s working area, and the title bar matches the other LazyAutomatar network tools.\r\n\r\n### Security\r\n- Live sessions block configuration, write, reload, copy and clear commands before they reach a device, and fall back to `terminal datadump` on Small Business switches that reject `terminal length 0`.",
-    "developer":  "Yash Nalawde",
-    "repository":  "https://github.com/LazyAutomatar/Switch-Handover-Generator",
-    "packages":  [
-                     {
-                         "platform":  "win-x64",
-                         "packageType":  "installer",
-                         "filename":  "SwitchHandoverGenerator_Setup_v2.1.0.exe",
-                         "sha256":  "a8c695189232785609c8fe70116185da44605992b8e7d8141c4498de8336bb40",
-                         "bytes":  50430275
-                     },
-                     {
-                         "platform":  "win-x64",
-                         "packageType":  "zip",
-                         "filename":  "SwitchHandoverGenerator-win-x64.zip",
-                         "sha256":  "8dbd0f9c1c88d35391b1a5feec980569e89210eee7082d0fe7106c33272eec34",
-                         "bytes":  50121024
-                     },
-                     {
-                         "platform":  "win-x64",
-                         "packageType":  "standalone",
-                         "filename":  "SwitchHandover.Desktop.exe",
-                         "sha256":  "33d1bf994e101432b7b8b3dca06137d5d3404c157bad2de0dc987d200f24c18d",
-                         "bytes":  56055050
-                     }
-                 ]
+  "product": "Switch Handover Generator",
+  "version": "2.2.0",
+  "tag": "v2.2.0",
+  "title": "Switch Handover Generator v2.2.0",
+  "releaseUrl": "https://github.com/LazyAutomatar/Switch-Handover-Generator/releases/tag/v2.2.0",
+  "downloadUrl": "https://github.com/LazyAutomatar/Switch-Handover-Generator/releases/download/v2.2.0/SwitchHandoverGenerator_Setup_v2.2.0.exe",
+  "assetName": "SwitchHandoverGenerator_Setup_v2.2.0.exe",
+  "sha256": "a30f6f26e5512dc7e7ab01bdc5a6026e2c72654f412c57be2e41a5ec0dffb66c",
+  "fileSizeBytes": 50453493,
+  "publishedAt": "2026-12-24T23:16:26.9355801Z",
+  "releaseNotes": "### Added\r\n- **Sources & log tab:** Every capture file gets its own status (Parsed, Skipped, Not recognised, Duplicate or Failed) with the reason, and the evidence log can be copied or saved.\r\n- **Readiness tab:** Readiness findings are listed critical first and can be exported as a Readiness Audit CSV.\r\n- **Topology tab:** Preview the diagram before export, move devices and zoom. Draw.io and Report ZIP exports use the layout shown.\r\n- **Source list:** Review the selected files, ZIPs and folders, remove any of them, and see missing paths flagged.\r\n- **Live results per device:** Each target shows Captured, Login failed, Unreachable or Failed, and a run can be cancelled from the Live SSH page.\r\n- **Linux installer:** `./install.sh` installs, updates and adds a menu entry without root.\r\n\r\n### Changed\r\n- **Adding folders:** Folder now adds to the selection instead of replacing it.\r\n- **Seed entries:** Typos and oversized subnets are reported with a reason before a live run starts.\r\n- **Capture folders:** Each live run saves into its own dated folder unless you pick one, and the last login that worked is tried first.\r\n- **Remembered settings:** Theme, display scale and handover and live capture options are kept for the next start.\r\n- **Clearer state:** Analyze stays off until the inputs are complete, exports stay off until there are results, and a notice appears when inputs change after an analysis.\r\n- **Menu button:** The button now sits in the title bar, so there is no empty strip beside the menu.\r\n- **Parsing:** Text patterns are prepared once instead of again for each line or port.\r\n\r\n### Fixed\r\n- **Bad files:** One unreadable or unrelated file no longer stops the analysis or adds an empty device, and a device captured twice is counted once, from the newest file.\r\n- **SSH login:** Switches that ask for the password step by step (keyboard-interactive) now accept the login.\r\n- **Small windows:** In the workspace every button can be reached: the menu shrinks to icons sooner and the page scrolls sideways when needed.\r\n- **Labels:** The disabled Excel button is readable in light mode, and the location field hint is no longer cut off.\r\n- **Status line:** Late progress messages no longer overwrite the final result.",
+  "developer": "Yash Nalawde",
+  "repository": "https://github.com/LazyAutomatar/Switch-Handover-Generator",
+  "packages": [
+    {
+      "platform": "win-x64",
+      "packageType": "installer",
+      "filename": "SwitchHandoverGenerator_Setup_v2.2.0.exe",
+      "sha256": "a30f6f26e5512dc7e7ab01bdc5a6026e2c72654f412c57be2e41a5ec0dffb66c",
+      "bytes": 50453493
+    },
+    {
+      "platform": "win-x64",
+      "packageType": "zip",
+      "filename": "SwitchHandoverGenerator-win-x64.zip",
+      "sha256": "f80dbe3df00c57553b705b3e461b7550679a3c3423a0669a0c02e6ebb94b4d5d",
+      "bytes": 50359032
+    },
+    {
+      "platform": "win-x64",
+      "packageType": "standalone",
+      "filename": "SwitchHandover.Desktop.exe",
+      "sha256": "65b90c53c527f4b1c7f35f7762355afda4f21ccb893df0546196d30ae9adac66",
+      "bytes": 56133224
+    },
+    {
+      "platform": "linux-x64",
+      "packageType": "tar.gz",
+      "filename": "SwitchHandoverGenerator-linux-x64.tar.gz",
+      "sha256": "b5ccafc711ec184ca0fc99335a36a30d30b10ea23c3ae65fe513d880cf502167",
+      "bytes": 48871012
+    },
+    {
+      "platform": "linux-arm64",
+      "packageType": "tar.gz",
+      "filename": "SwitchHandoverGenerator-linux-arm64.tar.gz",
+      "sha256": "e2a1b8c81ea2cb0fb81f7fe3fb2d197601a9fb20a7f8e5cd8390c8a3687b2c0c",
+      "bytes": 46549095
+    }
+  ]
 }
