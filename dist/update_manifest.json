@@ -1,45 +1,45 @@
 {
   "product": "Switch Handover Generator",
-  "version": "2.3.0",
-  "tag": "v2.3.0",
-  "title": "Switch Handover Generator v2.3.0",
-  "releaseUrl": "https://github.com/LazyAutomatar/Switch-Handover-Generator/releases/tag/v2.3.0",
-  "downloadUrl": "https://github.com/LazyAutomatar/Switch-Handover-Generator/releases/download/v2.3.0/SwitchHandoverGenerator_Setup_v2.3.0.exe",
-  "assetName": "SwitchHandoverGenerator_Setup_v2.3.0.exe",
-  "sha256": "5795b106b5f8c59e21b1e19bb3b7954b3d6fdc1ba9d8cbe95fc5a70a1dd50a0b",
-  "fileSizeBytes": 50764435,
-  "publishedAt": "2026-12-25T16:05:43.6812754Z",
-  "releaseNotes": "Installing this update means you agree to the new terms: https://github.com/LazyAutomatar/Switch-Handover-Generator/blob/main/EULA.txt\n\n### Added\n- **Topology tab:** The diagram now has device cards with name, address and model, cables coloured by type with a legend, port labels, and a port-channel drawn as one cable. Zoom with the mouse wheel, drag the background to look around, press Fit to see everything, and click a device or cable to highlight it.\n- **PDF report:** The new PDF button saves a report to read or print, with linked contents, the topology diagram, readiness findings and the tables. The complete port configuration stays in Excel and CSV.\n- **Report branding:** Enter your organization, engineer name and logo in Settings. They appear on the first page of the PDF. The Excel workbook, also inside the Report ZIP, then starts with a cover sheet and prints the organization on every page. The saved evidence log starts with both names. Leave everything empty and the reports stay as they were.\n\n### Changed\n- **Draw.io colours:** Fiber cables are a darker orange and copper cables a dark blue-grey, so they are easier to tell apart.\n- **Long names:** A device with a long name gets a wider card, on screen and in Draw.io.\n- **Links and port-channels:** Two port-channels between the same switches stay separate cables, and links to a wireless controller are drawn as uplinks.\n\n### Fixed\n- **Draw.io:** Stray control characters from a terminal log no longer make the file unreadable.\n- **Reading captures:** UTF-16 text files without a marker are read, for example from PowerShell. Text corrected with backspace in a terminal is read as it was meant.\n- **Neighbours in the diagram:** Port names of other makers are kept, a serial number behind a device name is removed, and access points with factory names are no longer merged into one device.\n- **Reset layout:** Port-channels stay together after a reset.",
+  "version": "2.3.1",
+  "tag": "v2.3.1",
+  "title": "Switch Handover Generator v2.3.1",
+  "releaseUrl": "https://github.com/LazyAutomatar/Switch-Handover-Generator/releases/tag/v2.3.1",
+  "downloadUrl": "https://github.com/LazyAutomatar/Switch-Handover-Generator/releases/download/v2.3.1/SwitchHandoverGenerator_Setup_v2.3.1.exe",
+  "assetName": "SwitchHandoverGenerator_Setup_v2.3.1.exe",
+  "sha256": "99cc17f925e0df8b403ffcd4d245c739740f04f220ed476d7001c2aea37acc85",
+  "fileSizeBytes": 50772765,
+  "publishedAt": "2026-12-25T17:54:07.0768086Z",
+  "releaseNotes": "Installing this update means you agree to the new terms: https://github.com/LazyAutomatar/Switch-Handover-Generator/blob/main/EULA.txt\n\n### Added\n- **Updates on Linux:** Download & install update now works on Linux as on Windows. The app downloads the package from the official release, checks its SHA-256 checksum, installs it and starts again. If the installation fails, the old version stays. Updating from 2.3.0 or older is done by hand one last time.\n\n### Changed\n- **First page of the PDF:** The page now uses its full width. It shows title and location with the logo at the top right, date, organization and engineer in one row, and the site in figures: switches, connected ports, VLANs, critical findings and warnings. The linked contents stand beside a list of the switches with model and address.\n- **Excel cover sheet:** The cover has the same order and the same figures, with the linked sheets beside the switches. It still appears only when report branding is filled in.\n- **Long names:** A name that does not fit on the first page of the PDF ends with \"…\".\n\n### Fixed\n- **Crash on Review:** Opening the list of selected sources no longer closes the app.\n- **Crash in the vault:** Saving a credential preset, or unlocking a vault that holds one, no longer closes the app. Presets saved before the crash are still there.\n- **Source list:** The Remove button is no longer cut off at the right edge.\n- **Update button:** On Linux, Download & install update did nothing and gave no message.\n- **Port Capacity and Readiness:** Both now cover every port, also when the All ports option is off. Before, err-disabled ports without a neighbour were missing then.\n- **Captures without a hostname:** Such switches now appear in Port Capacity and in the device checks of Readiness, each one by itself.",
   "developer": "Yash Nalawde",
   "repository": "https://github.com/LazyAutomatar/Switch-Handover-Generator",
   "packages": [
     {
       "platform": "win-x64",
       "packageType": "installer",
-      "filename": "SwitchHandoverGenerator_Setup_v2.3.0.exe",
-      "sha256": "5795b106b5f8c59e21b1e19bb3b7954b3d6fdc1ba9d8cbe95fc5a70a1dd50a0b",
-      "bytes": 50764435
+      "filename": "SwitchHandoverGenerator_Setup_v2.3.1.exe",
+      "sha256": "99cc17f925e0df8b403ffcd4d245c739740f04f220ed476d7001c2aea37acc85",
+      "bytes": 50772765
     },
     {
       "platform": "win-x64",
       "packageType": "zip",
       "filename": "SwitchHandoverGenerator-win-x64.zip",
-      "sha256": "a79e78015609a7a401ec10866e58c1f6ed44c30579a260ab13f13668dfbaadb5",
-      "bytes": 50590153
+      "sha256": "b63469727f238412ca495ff0f44f9dd61eb281e59bd0e5f34b2b3d39af8f2b7c",
+      "bytes": 50600724
     },
     {
       "platform": "linux-x64",
       "packageType": "tar.gz",
       "filename": "SwitchHandoverGenerator-linux-x64.tar.gz",
-      "sha256": "81759534d8dd7d984a80696923710ea102ae81005502ba58eb757f5d3c3aac68",
-      "bytes": 49158319
+      "sha256": "8adbb66d02ca8b676675b1ca76459bcf63dbe699eadc82a6770151c89a4b7585",
+      "bytes": 49165870
     },
     {
       "platform": "linux-arm64",
       "packageType": "tar.gz",
       "filename": "SwitchHandoverGenerator-linux-arm64.tar.gz",
-      "sha256": "90a9c8bc71500c699f07632b6c13aa2ffdef5c66b172d4a49398bd4900cf30b0",
-      "bytes": 46841145
+      "sha256": "9e24804db1b707d45748ebc98c8679457bfdbd1699b4f7516dd85003a3e5ea43",
+      "bytes": 46846436
     }
   ]
 }
